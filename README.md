@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="Gemini_Generated_Image_jsgz31jsgz31jsgz.jpeg" width="100%" alt="Nada Annuzaili">
 </p>
