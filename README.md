@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="Nada%20Annuzaili_%20Code,%20Build,%20Innovate.png" width="100%" alt="Nada Annuzaili">
+  <img src="Gemini_Generated_Image_wluxwrwluxwrwlux.jpeg" width="100%" alt="Nada Annuzaili">
 </p>
 
 <h2 align="center">Nada Annuzaili</h2>
