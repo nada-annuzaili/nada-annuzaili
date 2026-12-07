@@ -14,7 +14,7 @@
 
 ### About Me
 
-I'm an Information Technology student focused on software and application development, with a growing interest in Artificial Intelligence and Machine Learning.
+Software Engineer|Final-Year Student focused on software and application development, with a growing interest in Artificial Intelligence and Machine Learning.
 
 I enjoy transforming ideas into practical software solutions, exploring new technologies, and developing applications that address real-world needs.
 
